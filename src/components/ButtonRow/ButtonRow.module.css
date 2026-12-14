@@ -1,2 +1,6 @@
 .buttonRow {
+    /* height: min-content;
+    overflow-x: scroll; */
+    overflow: auto;
+    white-space: nowrap;
 }
